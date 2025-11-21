@@ -1,0 +1,73 @@
+/* styles.css - simple and responsive */
+:root{
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --accent:#667eea;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#0f172a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.container{
+  max-width:900px;
+  margin:48px auto;
+  padding:16px;
+}
+header h1{margin:0;font-size:1.75rem}
+.subtitle{color:var(--muted)}
+.card{
+  background:var(--card);
+  padding:20px;
+  margin-top:16px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(12,18,35,0.06);
+}
+.choices{list-style:none;padding:0;margin:12px 0}
+.choices li{
+  margin-bottom:10px;
+}
+.choice-btn{
+  display:block;
+  width:100%;
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid #e6e9ef;
+  background:transparent;
+  text-align:left;
+  cursor:pointer;
+  transition:transform .08s ease;
+}
+.choice-btn:hover{transform:translateY(-2px)}
+.controls{display:flex;gap:12px;margin-top:12px}
+.btn{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.restart-button.loading{opacity:0.7;pointer-events:none}
+.results-card{display:flex;flex-direction:column;gap:8px;align-items:center}
+.badge{font-size:2.5rem}
+.confetti{
+  position:fixed;
+  top:0;
+  width:12px;
+  height:18px;
+  opacity:0.95;
+  transform:translateY(-20px);
+  animation:fall 3s linear forwards;
+  border-radius:2px;
+  z-index:9999;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg); opacity:0.95}
+}
+.footer{max-width:900px;margin:12px auto;text-align:center;color:var(--muted)}
